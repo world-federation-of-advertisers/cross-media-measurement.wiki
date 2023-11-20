@@ -4,4 +4,5 @@ Welcome to the cross-media-measurement wiki!
 * Halo Overview
 * Halo Core Specs
 * Role/Document: Matrix 
+* Halo Glossary
 
