@@ -88,6 +88,20 @@ The CMMS orchestrates the interactions between participants that provide inputs 
 
 The inputs to the CMMS and the outputs it produces allow for a range of configurations that can be determined by each market’s Local Measurement Service. A Local Measurement Service is operated by a local market under its own governance, commercial, auditing and contractual terms, keeping a view of global best practices in mind. These relationships are summarised in the following diagram.
 
+** <<Pic goes here>>**
+
+This document provides a high-level view of the Halo Framework and its CMMS, which includes both technological and non-technological aspects. The Halo Framework is designed to be deployed in multiple markets, so local markets need to understand what decisions are required to correctly deploy the Halo CMMS.
+
+Therefore Halo is working on the next level of documentation that is split into two parts:
+Halo Core Specification: describes the roles and responsibilities of participants in any Local Measurement Service and the decisions that must be made to successfully deploy the CMMS locally.
+Halo Local Specification: provides a template that allows a local market to consolidate all the local decisions and configurations in one place.
+
+These documents are introduced here so that the reader can appreciate in the following sections how local market deployments require local decisions, and allow for local market variations.
+
+This document continues with a review of the requirements that drove the creation of the Halo Framework. We then move on to an overview of the technologies that power it. This is followed by a more detailed dive into the Halo Framework’s architecture. We conclude with a discussion of local market deployment considerations and proposed next steps.
+
+
+
 
 
 
