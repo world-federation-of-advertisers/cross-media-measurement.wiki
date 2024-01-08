@@ -107,7 +107,7 @@ This document continues with a review of the requirements that drove the creatio
 In the [WFA Industry Framework, Establishing Principles For A New Approach To Cross-Media Measurement](https://wfanet.org/l/library/download/urn:uuid:ea16e189-7592-416e-be8e-063bd674de9e/wfa+industry+framework+for+xmm.pdf?format=save_to_disk&ext=.pdf) articulates a set of North Star advertiser and advertiser supported industry requirements for cross-media measurement. 
 These are summarised below.
 
-Advertiser North Star Requirements
+## ***Advertiser North Star Requirements***
 Full Life Cycle Measurement: enable all phases of measurement
 Pre-campaign audience planning
 Intra-campaign audience and frequency management and optimization
