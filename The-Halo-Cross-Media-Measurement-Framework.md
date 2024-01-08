@@ -108,22 +108,59 @@ In the [WFA Industry Framework, Establishing Principles For A New Approach To Cr
 These are summarised below.
 
 ## ***Advertiser North Star Requirements***
-Full Life Cycle Measurement: enable all phases of measurement
+* Full Life Cycle Measurement: enable all phases of measurement
 Pre-campaign audience planning
 Intra-campaign audience and frequency management and optimization
 Post-campaign audience evaluation 
 
-Continuous: always-on data capture, no buy-side tagging required 
+* Continuous: always-on data capture, no buy-side tagging required 
 Advertisers who have opted-in and met other requirements as specified by the local market (e.g., subscriptions, cleared legal and data sharing aspects, etc.) can access measurement on an ongoing basis, rather than campaign-by-campaign, limited-duration, fee-based campaign tracking. 
 
-Comprehensive: cross-media reporting across all media formats
+* Comprehensive: cross-media reporting across all media formats
 Full comparable cross-channel measurement, including linear TV and all digital formats inclusive of all digital and traditional media platforms and publishers regardless of size, relationship to users, technical expertise, etc.
 Measurement of an entire campaign without regard to media format
 Applicability to all major global markets with the ability to adapt to market-specific innovations
 
-Full Funnel: reach, frequency management and outcomes
+* Full Funnel: reach, frequency management and outcomes
 Deduplicated reach and frequency of media campaigns
 Integration of outcomes measurement to enable media audience and related analytics, such as attribution modelling, media mix modelling, brand lift, and sales lift
 
+## **Advertiser Supported Industry Requirements**
+**Privacy Centric:** respect the consumer and safeguard user privacy by incorporating the highest level of technical privacy standards and guarantees in order to meet the privacy requirements of today and to provide a development roadmap for meeting them in the future
+
+**Fair & Objective:** provide apples-to-apples comparison across TV and digital advertising through technology that solves for cross-media, open standards, and a neutral governance model
+
+**Global Trust & Transparency:** technical design and implementation are sufficiently transparent to build trust in the measurement service via open-source implementations, audits and verification, etc.
+
+**Advertising & Content:** capable of supporting both ads and content measurement with priority given to ads measurement
+
+## **Privacy Principles**
+Privacy principles have a deep influence on technical design choices and use of specific privacy-centric technologies is required to meet current and future regulatory requirements, and evolving user expectations. The Halo Framework was designed to: 
+* minimise the risk of re-identifying consumers; 
+* allow users to control the collection and use of their data; 
+* protect panellist identity; 
+* allow for compliance with applicable global and local privacy laws and regulations. 
+As such, the Halo Framework does not rely on identity graphs, browser fingerprinting, or third party cookies, although it is compatible with all of these.
+
+**Re-identification** 
+[Re-identification](https://georgetownlawtechreview.org/wp-content/uploads/2017/04/Lubarsky-1-GEO.-L.-TECH.-REV.-202.pdf) is the process by which records in a de-identified data set can be linked to specific individuals by combining them with records from another dataset, and is a risk that many industries face today. While it is impossible to fully eliminate the possibility of re-identification, to minimise its likelihood, data providers must have both strong contractual protections and quantifiable technical guarantees that guard against re-identification. As such, the Halo Framework incorporates technical measures like differential privacy and secure multiparty computation to help ensure that no participating entity learns more identifying information about individual users than the entity had before participating in this system, and that the ability to re-identify users is minimised.
+
+User Control
+Data providers should be able to provide their users with transparency and control over the collection and use of their data as it pertains to its availability in the measurement system. 
+The Halo Framework has allowed for this through the adoption of measurement technologies that allow user data to remain on systems that are either controlled by the data provider itself or when that is not feasible, a trusted delegate. The system also employs technical guarantees that prevent the data from being used for anything other than verified measurement use cases.
+
+Special Consideration for Panellists
+Panellists are those individuals and households who have provided consent for data providers to share their data for measurement. As such, to ensure fair and objective measurement, panellist identities must not be divulged to any data provider, save for those that are responsible for the panel itself and, when necessary, for the construction of reach models by a model provider. As with re-identification, the Halo Framework assumes a set of strong contractual protections and quantifiable technical guarantees to ensure this, and further assumes that any controls available to non-panelist users are available to panellists as well. Finally, as the technology progresses, we look forward to model training techniques that would preclude even the model provider from learning panellist identities.
+
+Privacy Laws and Regulations
+While the Halo Framework has been constructed with an eye toward complying with applicable global and local privacy laws and regulations, whether the solution actually achieves this is left to local markets to determine as their particular circumstances warrant.
+
+## **Data Security**
+
+As built, data from publishers, including campaign metadata, event data, and any derived aggregate, may only be used for the purposes of enabling specific cross-media advertising measurement use cases for individual advertisers, agencies, or other authorised users as determined by local markets. Similarly, once computed, outputs of the system are only made available to those authorised users (or their delegates) who requested them. Achieving this currently requires that each advertiser or agency opt-in to using a Local Measurement Service deployment of the Halo CMMS with each participating data provider. Additional mechanisms are being explored to make this process less onerous. 
+
+Once opted-in, a cryptographic consent signalling system, the details of which are beyond the scope of this document, ensures that data can only be accessed and decrypted by authorised parties.
+Prioritisation of Capabilities
+As part of the construction of the initial Halo [2020 Blueprint](https://github.com/world-federation-of-advertisers/project-site/blob/main/publications/Cross-Media-Measurement-System-For-Reach-And-Frequency.pdf), the below requirements were consolidated and divided into three categories: foundational features, reach and frequency use cases, and an advanced feature set to include outcomes. The following stack rank was the result of this exercise:
 
 
