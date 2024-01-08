@@ -100,4 +100,10 @@ These documents are introduced here so that the reader can appreciate in the fol
 
 This document continues with a review of the requirements that drove the creation of the Halo Framework. We then move on to an overview of the technologies that power it. This is followed by a more detailed dive into the Halo Framework’s architecture. We conclude with a discussion of local market deployment considerations and proposed next steps.
 
-WFAIndustryPrinciples IntheWFAIndustryFramework,EstablishingPrinciplesForANewApproachToCross-Media MeasurementarticulatesasetofNorthStaradvertiserandadvertisersupportedindustry requirementsforcross-mediameasurement.Thesearesummarisedbelow. AdvertiserNorthStarRequirements FullLifeCycleMeasurement:enableallphasesofmeasurement ● Pre-campaignaudienceplanning ● Intra-campaignaudienceandfrequencymanagementandoptimization ● Post-campaignaudienceevaluation Continuous:always-ondatacapture,nobuy-sidetaggingrequired ● Advertiserswhohaveopted-inandmetotherrequirementsasspecifiedbythelocal market(e.g.,subscriptions,clearedlegalanddatasharingaspects,etc.)canaccess measurementonanongoingbasis,ratherthancampaign-by-campaign, limited-duration, fee-basedcampaigntracking. Comprehensive:cross-mediareportingacrossallmediaformats ● Fullcomparablecross-channelmeasurement, includinglinearTVandalldigital formats inclusiveofalldigitalandtraditionalmediaplatformsandpublishersregardlessofsize, relationshiptousers, technicalexpertise,etc. ● Measurementofanentirecampaignwithoutregardtomediaformat ● Applicabilitytoallmajorglobalmarketswiththeabilitytoadapt tomarket-specific innovations FullFunnel:reach, frequencymanagementandoutcomes ● Deduplicatedreachandfrequencyofmediacampaigns ● Integrationofoutcomesmeasurement toenablemediaaudienceandrelatedanalytics, suchasattributionmodelling,mediamixmodelling,brandlift,andsaleslift
+# **WFA Industry Principles**
+
+In the [WFA Industry Framework, Establishing Principles For A New Approach To Cross-Media Measurement](https://wfanet.org/l/library/download/urn:uuid:ea16e189-7592-416e-be8e-063bd674de9e/wfa+industry+framework+for+xmm.pdf?format=save_to_disk&ext=.pdf) articulates a set of North Star advertiser and advertiser supported industry requirements for cross-media measurement. 
+These are summarised below.
+
+
+
