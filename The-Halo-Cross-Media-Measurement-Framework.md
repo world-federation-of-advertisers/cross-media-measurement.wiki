@@ -167,7 +167,11 @@ Once opted-in, a cryptographic consent signalling system, the details of which a
 Prioritisation of Capabilities
 As part of the construction of the initial Halo [2020 Blueprint](https://github.com/world-federation-of-advertisers/project-site/blob/main/publications/Cross-Media-Measurement-System-For-Reach-And-Frequency.pdf), the below requirements were consolidated and divided into three categories: foundational features, reach and frequency use cases, and an advanced feature set to include outcomes. The following stack rank was the result of this exercise:
 
-## **Prioritisation of Capabilities****
+## **Prioritisation of Capabilities**
 
 As part of the construction of the initial Halo [2020 Blueprint](https://github.com/world-federation-of-advertisers/project-site/blob/main/publications/Cross-Media-Measurement-System-For-Reach-And-Frequency.pdf), the below requirements were consolidated and divided into three categories: foundational features, reach and frequency use cases, and an advanced feature set to include outcomes. The following stack rank was the result of this exercise:
+
+**_Insert Table Here_**
+
+We are pleased to report that the progress on this list has been substantial and, as of April 2023, the Halo CMMS supports appropriately granular, always-on reach and frequency metrics for the set of basic segments, while an additional component supports the R/F reporting capability. APIs are provided for all functions. We will return to this list in the last section of this document, when considering Halo’s future directions.
 
