@@ -164,8 +164,6 @@ While the Halo Framework has been constructed with an eye toward complying with 
 As built, data from publishers, including campaign metadata, event data, and any derived aggregate, may only be used for the purposes of enabling specific cross-media advertising measurement use cases for individual advertisers, agencies, or other authorised users as determined by local markets. Similarly, once computed, outputs of the system are only made available to those authorised users (or their delegates) who requested them. Achieving this currently requires that each advertiser or agency opt-in to using a Local Measurement Service deployment of the Halo CMMS with each participating data provider. Additional mechanisms are being explored to make this process less onerous. 
 
 Once opted-in, a cryptographic consent signalling system, the details of which are beyond the scope of this document, ensures that data can only be accessed and decrypted by authorised parties.
-Prioritisation of Capabilities
-As part of the construction of the initial Halo [2020 Blueprint](https://github.com/world-federation-of-advertisers/project-site/blob/main/publications/Cross-Media-Measurement-System-For-Reach-And-Frequency.pdf), the below requirements were consolidated and divided into three categories: foundational features, reach and frequency use cases, and an advanced feature set to include outcomes. The following stack rank was the result of this exercise:
 
 ## **Prioritisation of Capabilities**
 
