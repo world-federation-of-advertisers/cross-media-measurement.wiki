@@ -107,5 +107,23 @@ This document continues with a review of the requirements that drove the creatio
 In the [WFA Industry Framework, Establishing Principles For A New Approach To Cross-Media Measurement](https://wfanet.org/l/library/download/urn:uuid:ea16e189-7592-416e-be8e-063bd674de9e/wfa+industry+framework+for+xmm.pdf?format=save_to_disk&ext=.pdf) articulates a set of North Star advertiser and advertiser supported industry requirements for cross-media measurement. 
 These are summarised below.
 
-<span style="font-size:16pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Industry Consortium</span></h2><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;">
+Advertiser North Star Requirements
+Full Life Cycle Measurement: enable all phases of measurement
+Pre-campaign audience planning
+Intra-campaign audience and frequency management and optimization
+Post-campaign audience evaluation 
+
+Continuous: always-on data capture, no buy-side tagging required 
+Advertisers who have opted-in and met other requirements as specified by the local market (e.g., subscriptions, cleared legal and data sharing aspects, etc.) can access measurement on an ongoing basis, rather than campaign-by-campaign, limited-duration, fee-based campaign tracking. 
+
+Comprehensive: cross-media reporting across all media formats
+Full comparable cross-channel measurement, including linear TV and all digital formats inclusive of all digital and traditional media platforms and publishers regardless of size, relationship to users, technical expertise, etc.
+Measurement of an entire campaign without regard to media format
+Applicability to all major global markets with the ability to adapt to market-specific innovations
+
+Full Funnel: reach, frequency management and outcomes
+Deduplicated reach and frequency of media campaigns
+Integration of outcomes measurement to enable media audience and related analytics, such as attribution modelling, media mix modelling, brand lift, and sales lift
+
+
 
