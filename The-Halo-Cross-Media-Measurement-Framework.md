@@ -326,22 +326,25 @@ Enumeration Survey Provider. The entity that provides the enumeration survey of 
 The following table shows the set of roles discussed above alongside Halo provided software libraries and/or components to support deployment or integration for that role. Roles that are not listed are not provided with any client libraries at this time, however API access to deployed components is simple enough not to require any special support. 
 
 
-**Role**                   **Halo provided Components/Libraries**
+**Role :: **                   **Halo provided Components/Libraries**
 ***
-Panel Provider(s)          Panellist Exchange Client Libraries
-VID Model Provider         Model Training Toolkit
-Census EDP                 Panellist Exchange Client Libraries
-                           VID Labelling Library     
-                           Privacy Budget Management Library
-                           Sketching Library          
-Non-Census EDP             Sketching Library
-Measurement Orchestrator   Kubernetes Kingdom Deployment
-Operator                   Measurement CLI
-MPC Worker Operator        Kubernetes Duchy Deployment
-MPC Aggregator Operator    Kubernetes Duchy Deployment
-Measurement Frontend       Kubernetes Reporting Server Deployment
-Operator                   > > Reporting CLI (Measurement Frontend)
+Panel Provider(s)::Panellist Exchange Client Libraries
 
+VID Model Provider:: Model Training Toolkit
+
+Census EDP :: Panellist Exchange Client Libraries, VID Labelling Library, Privacy Budget Management Library, Sketching Library
+          
+Non-Census EDP :: Sketching Library
+
+Measurement Orchestrator :: Kubernetes Kingdom Deployment
+
+Operator :: Measurement CLI
+
+MPC Worker Operator :: Kubernetes Duchy Deployment
+
+MPC Aggregator Operator :: Kubernetes Duchy Deployment
+
+Measurement Frontend Operator :: Kubernetes Reporting Server Deployment, Reporting CLI (Measurement Frontend)
 
 All libraries are compatible with the JVM, except for the Virtual People Labeler and Sketching Library, which have both C++ and JVM compatible implementations. The CMMS components for the Measurement Orchestrator, MPC Nodes, and Measurement Frontend are available as complete Kubernetes deployments. The APIs exposed by the Kubernetes deployments are available as [gRPC](https://grpc.io/) services and can be accessed natively in most modern programming languages. The complete set of libraries and components mentioned above are described in the following table.
 
