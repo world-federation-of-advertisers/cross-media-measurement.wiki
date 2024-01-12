@@ -1,4 +1,4 @@
-Halo CMM Core Specification document will go here.
+
 
 <html>
 <body>
