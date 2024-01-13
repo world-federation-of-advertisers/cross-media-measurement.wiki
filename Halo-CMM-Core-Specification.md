@@ -55,6 +55,8 @@ Halo Framework – Overall Outline
 The Halo Framework is a solution for ad campaign and content audience measurement that is designed as a secure and decentralised system of components and roles. The Halo Framework protects data and information of all stakeholders involved in the framework and, at the same time, protects privacy of internet users exposed to the measured advertising campaigns or consuming the measured digital content.
 A general overview of the Halo Framework is shown below:
 
+![Halo Framework](https://github.com/world-federation-of-advertisers/cross-media-measurement/blob/tej_halo_wiki_images/HaloFramework.png)
+
 The Halo Framework defines the following general roles:
 Enumeration Survey Provider (ESP)
 The party that provides the enumeration survey of the population under measurement. The enumeration survey is a [Territory] representative survey to establish size, composition and behaviour, such as media usage, of the Population in the Territory. The outcome are the Universe Estimates used by the VID Model Provider, Measurement Frontend and Non-Census EDPs.
