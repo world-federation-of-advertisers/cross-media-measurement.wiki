@@ -1,1 +1,1 @@
-**WFA** **HALO** **GLOSSARY**
+**Property of WFA** **HALO** **DO NOT SHARE, COPY or DISTRIBUTE**
