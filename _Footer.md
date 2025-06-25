@@ -1,1 +1,1 @@
-**WFA** **ANA** **ISBA**
+**WFA** **HALO** **GLOSSARY**
