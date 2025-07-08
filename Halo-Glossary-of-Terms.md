@@ -25,7 +25,7 @@ B
 H
 I
 **J**
-| Joint Industry Committee | JIC | |
+| Joint Industry Committee | JIC | A JIC is an industry-funded and -governed body that sets measurement standards, methodologies, and auditing practices for media metrics such as reach, frequency, impressions, or ratings. It ensures transparency, consistency, and comparability across platforms, channels, and measurement vendors |
 K
 L
 **M**
