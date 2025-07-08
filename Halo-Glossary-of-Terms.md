@@ -34,16 +34,16 @@ N
 O
 **P**
 | Privacy Budget Management | PBM | Privacy Budget Manager (PBM) is the component that ensures [differential privacy](https://en.wikipedia.org/wiki/Differential_privacy) for the data sent out from EDPs. This is the way EDPs ensure their users cannot be identified with attacks such as an [averaging attack](https://github.com/world-federation-of-advertisers/cross-media-measurement/tree/main/docs/dp_intro) |
-|Panel Exchange | PX  |  |
+|Panel Exchange | PX  | In the Halo cross-media measurement framework, a Panel Exchange (PX) is the secure system for exchanging privacy-safe panel data between platforms and measurement components. It allows Event Data Providers (EDPs), to contribute panel-based observations that enhance measurement accuracy — **without compromising user privacy** |
 Q
 R
 **S**
-| Software Development Toolkit | SDK | |
+| Software Development Toolkit | SDK | An SDK (Software Development Kit) is a collection of tools, libraries, documentation, and code samples that developers use to build applications for a specific platform, service, or framework |
 **T**
-| Trusted Execution Environment | TEE| |
+| Trusted Execution Environment | TEE| A Trusted Execution Environment (TEE) is a secure, isolated area within a computer's main processor that ensures code and data loaded inside it are protected in terms of confidentiality and integrity — even from the rest of the system, including the operating system, hypervisor, and root users |
 U
 **V**
-| Virtual IDentifier | VID |  |
+| Virtual IDentifier | VID | In the Halo cross-media measurement framework, a Virtual ID (VID) is a privacy-preserving identifier used to represent a person or household without revealing their actual identity. It enables deduplication, matching, and measurement across multiple platforms while adhering to strict privacy standards like GDPR & MRC |
 **W**
 |World Federation of Advertisers| WFA      | means the World Federation of Advertisers, whose CMM initiative  oversees the development and maintenance of the Core Specification via Halo|
 X
