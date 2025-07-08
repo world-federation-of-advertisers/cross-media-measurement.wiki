@@ -24,7 +24,8 @@ B
 |Google Cloud Platrom | GCP |  |
 H
 I
-J
+**J**
+| Joint Industry Committee | JIC | |
 K
 L
 **M**
@@ -32,7 +33,7 @@ L
 N
 O
 **P**
-| Privacy Budget management | PBM |  |
+| Privacy Budget Management | PBM | Privacy Budget Manager (PBM) is the component that ensures [differential privacy](https://en.wikipedia.org/wiki/Differential_privacy) for the data sent out from EDPs. This is the way EDPs ensure their users cannot be identified with attacks such as an [averaging attack](https://github.com/world-federation-of-advertisers/cross-media-measurement/tree/main/docs/dp_intro) |
 |Panel Exchange | PX  |  |
 Q
 R
