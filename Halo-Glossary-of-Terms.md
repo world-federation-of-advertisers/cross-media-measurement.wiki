@@ -7,9 +7,9 @@
 B
 |  |  |  |
 **C**
-| Common Expression Language | CEL |  |
-| Command-line Interface | CLI |  |
-|Cross Media M| CMM          | WFA led initiative|
+| Common Expression Language | CEL | Common Expression Language is a lightweight, fast, and secure expression language developed by Google. It allows developers and systems to define and evaluate conditions, rules, or policies in a human-readable and runtime-safe format — without writing full-blown code. |
+| Command-line Interface | CLI | A Command-Line Interface (CLI) is a text-based interface that allows users to interact with software or operating systems by typing commands into a console or terminal — rather than using graphical menus and buttons |
+|Cross Media Measurement| CMM          | WFA led initiative|
 |  |  |  |
 **D**
 | Data Clean Room | DCR | A Data Clean Room is a secure, privacy-preserving environment that allows multiple parties to analyze combined data sets without directly sharing raw data with each other. It enables collaborative analysis while ensuring compliance with privacy laws and data protection policies |
