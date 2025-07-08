@@ -13,7 +13,7 @@ B
 |  |  |  |
 **D**
 | Data Clean Room | DCR | A Data Clean Room is a secure, privacy-preserving environment that allows multiple parties to analyze combined data sets without directly sharing raw data with each other. It enables collaborative analysis while ensuring compliance with privacy laws and data protection policies |
-|Demand Side Platform  | DSP |  |
+|Demand Side Platform  | DSP | A Demand-Side Platform (DSP) is a programmatic advertising technology platform that allows advertisers and agencies to automate the buying of digital ad inventory across multiple publishers, websites, and apps — all from a single interface |
 | DPM | Date Provider Module | Module or Componenet of the Halo Platform that helps in aggregating data from multiple EDPs  |
 **E**
 |Event Data Provider| EDP |means the party that, either directly or through an EDP Census Aggregator, provides EDP Training Inputs and Sketches into the CMMS, and owns a Reportable Event Group. An EDP may be an EDP Direct or an EDP Indirect.|
