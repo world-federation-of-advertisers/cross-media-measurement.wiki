@@ -55,7 +55,7 @@ Other
 
 **REFERENCES**
 
-Links for Reference Material on Halo site:
+Resources on Halo site:
  https://halo.wfanet.org/main-menu/resources
 
 [Halo GitHub site](https://github.com/world-federation-of-advertisers)
