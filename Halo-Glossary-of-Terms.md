@@ -12,7 +12,7 @@ B
 |Cross Media M| CMM          | WFA led initiative|
 |  |  |  |
 **D**
-| Data Clean Room | DCR |  |
+| Data Clean Room | DCR | A Data Clean Room is a secure, privacy-preserving environment that allows multiple parties to analyze combined data sets without directly sharing raw data with each other. It enables collaborative analysis while ensuring compliance with privacy laws and data protection policies |
 |Demand Side Platform  | DSP |  |
 | DPM | Date Provider Module | Module or Componenet of the Halo Platform that helps in aggregating data from multiple EDPs  |
 **E**
