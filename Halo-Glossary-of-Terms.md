@@ -52,4 +52,11 @@ z
 Other
 |  |  |  |
 
-Note: Coming soon..
+
+**REFERENCES**
+Links for Reference Material on Halo site:
+ https://halo.wfanet.org/main-menu/resources
+
+[Halo GitHub site](https://github.com/world-federation-of-advertisers)
+[Halo Releases/ Milestones](https://github.com/world-federation-of-advertisers/cross-media-measurement/milestones)
+[Glossary of Terms](https://github.com/world-federation-of-advertisers/cross-media-measurement/wiki/Halo-Glossary-of-Terms)
