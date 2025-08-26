@@ -17,7 +17,7 @@ B
 | DPM | Date Provider Module | Module or Componenet of the Halo Platform that helps in aggregating data from multiple EDPs  |
 **E**
 |Event Data Provider| EDP |means the party that, either directly or through an EDP Census Aggregator, provides EDP Training Inputs and Sketches into the CMMS, and owns a Reportable Event Group. An EDP may be an EDP Direct or an EDP Indirect.|
-|EDP Aggregator| EDP Ag/ EDP Agg| |
+|EDP Aggregator| EDPA | |
 **F**
 |  |  |  |
 **G**
